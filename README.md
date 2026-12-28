@@ -1,4 +1,7 @@
 # zeus
+
+**Documentation:** <https://docs.vscp.org/>
+
 Ethernet carrier board for VSCP
 <hr>
 
